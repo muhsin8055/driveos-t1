@@ -1,0 +1,10 @@
+*.apk
+*.apkm
+*.idsig
+*.keystore
+local.properties
+build/
+.gradle/
+mac-install-kit/apps/*.apk
+mac-install-kit/apps/facebook/
+.DS_Store
